@@ -1,0 +1,72 @@
+<!--Looks like you're ready to get making with Pitt Fuego Webtext Generator. Good luck. Let's remember a few basics:
+
+1. If you haven't worked through an introductory project like "I Am...A Project in Becoming," please do so. It will give you the basic skills to use this webtext generator.
+2. Use HTML5 compatible file formats.
+3. Reduce image size when possible. 
+4. Keep asset names simple and machine readable. We recommend camelCase. 
+5. Match asset name and file type in your code. Be case sensitive. 
+6. Consider accessibility: Use alt-text to describe images for the visually impaired, be descriptive when labeling links, and use clear button language. 
+7. Be respectful of your own and others' privacy. 
+8. Consult W3 or Stack Overflow when our code is not working or you need it to do something more than it's doing.
+9. When you make a mistake, Control Z, Control Z, Control Z...
+10. Publish, share, spread the love!-->
+
+<!--BTW. You can leave these hidden HTML text fields be, or delete them. They are but road signs, absent from the larger design-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Pitt Fuego</title>
+<link rel="icon" type="image/jpg" href="favicon.jpg">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=300, initial-scale=1">
+<link rel="stylesheet" type="text/css" href="style.css">
+<!--We've added Google Fonts to The Webtext Generator. Go to https://www.w3schools.com/howto/howto_google_fonts.asp to find fonts and add them to this stylesheet link and to the html selector on style.css-->
+<link href='https://fonts.googleapis.com/css?family=Roboto' rel='stylesheet'>
+</head>
+<div class="flexbox-container">
+    <div class="row">
+        <div class="column">
+          <p><i>Starter Pokemon.</i></p>
+            <img src="pgrid1.png" alt="describe the image HERE for accessibility purposes">
+            <img src="pgrid2.jpeg" alt="describe the image HERE for accessibility purposes">
+        </div>
+        <div class="column">
+            <img src="pgrid3.webp" alt="describe the image HERE for accessibility purposes">
+            <img src="pgrid4.png" alt="describe the image HERE for accessibility purposes">
+        </div>
+        <div class="column">
+            
+            
+        </div>
+    </div>
+        
+  </div>
+<body>
+  <img id="bouncer1" src="pokemonball.png" alt="Bouncing image" style="position:absolute; left:0; top:0; width:100px;">
+  <img id="bouncer2" src="masterball.png" alt="Bouncing image" style="position:absolute; left:0; top:0; width:100px;">
+  <img id="bouncer3" src="ultraball.png" alt="Bouncing image" style="position:absolute; left:0; top:0; width:100px;">
+  <img id="bouncer4" src="greatball.png" alt="Bouncing image" style="position:absolute; left:0; top:0; width:100px;">
+
+  <script>
+    function bounce(img, x, y, dx, dy) {
+      function animate() {
+        x += dx;
+        y += dy;
+        let w = window.innerWidth - img.width;
+        let h = window.innerHeight - img.height;
+        if (x < 0 || x > w) dx = -dx;
+        if (y < 0 || y > h) dy = -dy;
+        img.style.left = x + 'px';
+        img.style.top = y + 'px';
+        requestAnimationFrame(animate);
+      }
+      animate();
+    }
+
+    bounce(document.getElementById('bouncer1'), 0, 0, 2, 2);
+    bounce(document.getElementById('bouncer2'), 100, 100, 3, 2);
+    bounce(document.getElementById('bouncer3'), 200, 200, 2, 3);
+    bounce(document.getElementById('bouncer4'), 300, 50, 3, 4);
+  </script>
+
